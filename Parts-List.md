@@ -7,6 +7,9 @@
 * ADXL345 Breakout Board 
 
     https://www.sparkfun.com/products/9836
+* Breadboards and wires 
+
+    http://www.amazon.com/Boundto-120PCS-Breadboard-Solderless-Prototype/dp/B017FXDLE6
 * Break-away headers - 40-pin male 
 
     https://www.sparkfun.com/products/116
