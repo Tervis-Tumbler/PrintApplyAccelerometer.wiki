@@ -16,3 +16,11 @@
 * 8 GB SD Card 
 
     http://www.amazon.com/Kingston-microSDHC-Memory-SDC4-8GB/dp/B001CQT0X4
+
+* 330 Ohm resistor
+* LED light
+* Momentary push-button switch - Normally Open
+* 2 x RJ45 8-pin connector + breakout board
+
+    https://www.sparkfun.com/products/643
+    https://www.sparkfun.com/products/716
