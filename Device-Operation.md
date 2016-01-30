@@ -22,7 +22,7 @@ Connect to the Beaglebone Black through SSH and check the date with the followin
 
     date
 
-If the date is not accurate, check network connection and use the following command:
+If the date is not accurate, check network connection and use the following command to synchronize the time:
 
     ntp -s ntpserverofchoice
 
