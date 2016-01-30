@@ -8,3 +8,14 @@ Add the following line to the end of the file:
 
     # CAPE=BB-SPI0-01
 
+## Set up the Periphery library #
+
+Provides Python libraries for SPI communication. Install as follows:
+
+    git clone https://github.com/vsergeev/python-periphery.git
+    cd python-periphery
+    python setup.py install
+
+Usage of the library can be found at http://python-periphery.readthedocs.org/en/latest/spi.html.
+
+
