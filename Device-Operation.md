@@ -71,4 +71,4 @@ Other values can be manipulated as well, such as:
 
     =YY/250
 
-where YY is the data for each "x","y", and "z" column. This will give decimal values g.
+where YY is the corresponding data cell for each "x","y", and "z" column. This will give decimal values g.
