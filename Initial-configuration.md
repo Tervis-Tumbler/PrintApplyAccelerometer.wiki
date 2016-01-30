@@ -47,7 +47,7 @@ Create new partition with:
     # hit return for default "Last sector"
     w # to write changes to disk
     
-Format partition with:
+Format partition with ext4 for best performance:
 
     mkfs.ext4 /dev/mmcblkX # where X is the number of the uSD device.
 
