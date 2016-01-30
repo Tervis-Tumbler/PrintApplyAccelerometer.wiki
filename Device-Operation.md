@@ -1,0 +1,18 @@
+## Please follow the instructions on the Initial Configuration page before proceeding #
+
+## Make all necessary connections #
+
+Proper operation requires that the ADXL345 accelerometer be connected before powering on the Beaglebone Black. The ADXL345 is configured on boot. Check wiring to make sure everything is connected properly.
+
+The Beaglebone Black also requires an active Internet connection to obtain the correct time. It is imperative that the correct time is configured on the Beaglebone so that the device logs are time-stamped accurately.
+
+Make sure the uSD card is inserted before boot. Otherwise, log files will be written directly to the onboard eMMC and may have other undesired side effects.
+
+## Power on the Beaglebone Black #
+
+If using the TPLINK PoE module, **make sure it is set for 5v output**. This is extremely important. Higher voltages will damage the power regulator on the Beaglebone Black.
+
+Otherwise, use the 5v 1A power adapter included in the kit.
+
+Applying power will immediately boot the Beaglebone Black. If using the PoE module, there may be a slight delay before the module provides power.
+
