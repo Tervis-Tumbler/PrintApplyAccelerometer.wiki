@@ -1,8 +1,8 @@
-# Please follow the instructions on the Initial Configuration page before proceeding #
+# Please follow the instructions on the Initial Configuration page before proceeding! #
 
 ## Make all necessary connections #
 
-Proper operation requires that the ADXL345 accelerometer be connected before powering on the Beaglebone Black. The ADXL345 is configured on boot. Check wiring to make sure everything is connected properly.
+Proper operation requires that the ADXL345 accelerometer be connected before powering on the Beaglebone Black. The ADXL345 is configured on boot. Check the schematic and wiring to make sure everything is connected properly.
 
 The Beaglebone Black also requires an active Internet connection to obtain the correct time. It is imperative that the correct time is configured on the Beaglebone so that the device logs are time-stamped accurately.
 
