@@ -68,3 +68,22 @@ Edit the file system table:
 Add the following line to the end of the file:
 
     UUID=Your-uSD-UUID /media/card ext4 nofail 0 0
+
+## Miscellaneous network configuration #
+
+Adding this will create a subinterface with a static IP for eth0. It is used when a static configuration is required for a certain network, but DHCP is used elsewhere on the same interface.
+
+Edit network configuration file:
+
+    nano /etc/network/interfaces
+
+Add the following lines to the end of the file with the appropriate values:
+
+	auto eth0:1
+	iface eth0:1 inet static
+			address X.X.X.X
+			netmask 255.255.255.0
+			network X.X.X.X
+			gateway X.X.X.X
+			dns-nameservers X.X.X.X X.X.X.X
+			up route add default gw X.X.X.X
