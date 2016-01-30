@@ -32,11 +32,17 @@ Hold down the push-button. The LED will light to indicate the device has begun t
 
 Maximum record times have not been tested; however, recording has been tested up to 30 seconds with no issues.
 
+## Log files #
+
 All data is set to be written to /media/card with the following naming convention:
 
     ADXL_timestamp.txt
 
-Data is recorded as a single line of JSON-encoded information, like so:
+Data is recorded as a single line JSON array, ending in a newline, like so:
+
+    [{"y": 39, "x": -4, "z": 253, "time": 1453992290.752461}, {"y": 34, "x": -7, "z": 249, "time": 1453992290.758719}, ...
+
+The objects are structured as follows:
 
 	[
 	  {
@@ -44,12 +50,11 @@ Data is recorded as a single line of JSON-encoded information, like so:
 		"x": -4,
 		"z": 253,
 		"time": 1453992290.752461
-	  },
-	  {
-		"y": 34,
-		"x": -7,
-		"z": 249,
-		"time": 1453992290.758719
-	  },
-    and so on...
+	  }
+    ]
 
+"x","y","z" values are all measured in units of 1/250 g, or 4 mg/unit. These units may be divided by 250 to obtain decimal values of g.
+
+"time" is recorded in Unix time, i.e. seconds since Epoch.
+
+A Logstash configuration file has been provided to parse this data.
