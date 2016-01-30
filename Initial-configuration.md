@@ -8,7 +8,7 @@ Add the following line to the end of the file:
 
     CAPE=BB-SPI0-01
 
-## Set up the Periphery library #
+## Install the Periphery library #
 
 Provides Python libraries for SPI communication. Install as follows:
 
@@ -17,6 +17,12 @@ Provides Python libraries for SPI communication. Install as follows:
     python setup.py install
 
 Usage of the library can be found at http://python-periphery.readthedocs.org/en/latest/spi.html.
+
+## Install Get-ADXL
+
+    git clone https://github.com/Tervis-Tumbler/PrintApplyAccelerometer.git
+
+Follow directions here to make the script into a service: https://gist.github.com/tstellanova/7323116.
 
 ## Format uSD card and mount automatically on boot #
 
