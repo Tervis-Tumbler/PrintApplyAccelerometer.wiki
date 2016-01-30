@@ -16,3 +16,18 @@ Otherwise, use the 5v 1A power adapter included in the kit.
 
 Applying power will immediately boot the Beaglebone Black. If using the PoE module, there may be a slight delay before the module provides power.
 
+## Optional: Verify time synchronization
+
+Connect to the Beaglebone Black through SSH and check the date with the following command:
+
+    date
+
+If the date is not accurate, check network connection and use the following command:
+
+    ntp -s ntpserverofchoice
+
+## Record accelerometer data #
+
+Hold down the push-button. The LED will light to indicate the device has begun to record. To finish recording, let go of the push-button. The LED will flash twice once the data is written to disk. 
+
+Maximum record times have not been tested; however, recording has been tested up to 30 seconds with no issues.
