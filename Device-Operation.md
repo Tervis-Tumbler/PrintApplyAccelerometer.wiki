@@ -1,4 +1,4 @@
-## Please follow the instructions on the Initial Configuration page before proceeding #
+# Please follow the instructions on the Initial Configuration page before proceeding #
 
 ## Make all necessary connections #
 
