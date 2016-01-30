@@ -40,7 +40,7 @@ All data is set to be written to /media/card with the following naming conventio
 
 Data is recorded as a single line JSON array, ending in a newline, like so:
 
-    [{"y": 39, "x": -4, "z": 253, "time": 1453992290.752461}, {"y": 34, "x": -7, "z": 249, "time": 1453992290.758719}, ...
+    [{"y": 39, "x": -4, "z": 253, "time": 1453992290.752461}, ..., {"y": 34, "x": -7, "z": 249, "time": 1453992290.758719}]\n
 
 The objects are structured as follows:
 
@@ -58,3 +58,17 @@ The objects are structured as follows:
 "time" is recorded in Unix time, i.e. seconds since Epoch.
 
 A Logstash configuration file has been provided to parse this data.
+
+## Make use of the output #
+
+Future enhancements may include integration with Plot.ly, a cloud service for charting/graphing data. For now, JSON data can be converted to a CSV (with http://konklone.io/json/, for example), and then uploaded to Plot.ly. However, in order for Plot.ly's time-stamp data tool to work, the time-stamp must be in **milliseconds** since Epoch. The timestamp field must be multiplied by 1000. This can easily be done with an Excel formula in a new column, like so:
+
+    =XX*1000 
+
+where XX is the corresponding time-stamp data cell.
+
+Other values can be manipulated as well, such as:
+
+    =YY/250
+
+where YY is the data for each "x","y", and "z" column. This will give decimal values g.
