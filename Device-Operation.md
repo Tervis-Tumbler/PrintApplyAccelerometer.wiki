@@ -31,3 +31,25 @@ If the date is not accurate, check network connection and use the following comm
 Hold down the push-button. The LED will light to indicate the device has begun to record. To finish recording, let go of the push-button. The LED will flash twice once the data is written to disk. 
 
 Maximum record times have not been tested; however, recording has been tested up to 30 seconds with no issues.
+
+All data is set to be written to /media/card with the following naming convention:
+
+    ADXL_timestamp.txt
+
+Data is recorded as a single line of JSON-encoded information, like so:
+
+	[
+	  {
+		"y": 39,
+		"x": -4,
+		"z": 253,
+		"time": 1453992290.752461
+	  },
+	  {
+		"y": 34,
+		"x": -7,
+		"z": 249,
+		"time": 1453992290.758719
+	  },
+    and so on...
+
