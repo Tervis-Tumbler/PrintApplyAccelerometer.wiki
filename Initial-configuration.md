@@ -2,11 +2,11 @@
 
 The ADXL345 accelerometer uses SPI for communication. The Beaglebone Black needs to be set up to load the device tree overlay on boot. 
 
-    # nano /etc/default/capemgr
+    nano /etc/default/capemgr
 
 Add the following line to the end of the file:
 
-    # CAPE=BB-SPI0-01
+    CAPE=BB-SPI0-01
 
 ## Set up the Periphery library #
 
@@ -21,6 +21,44 @@ Usage of the library can be found at http://python-periphery.readthedocs.org/en/
 ## Format uSD card and mount automatically on boot #
 
 Use fdisk to find the appropriate device:
+
     fdisk -l
 
+Select the uSD device:
 
+    fdisk /dev/mmcblkX   # where X is the number of the uSD device.
+
+Delete existing partitions with:
+
+    d # repeat as need for remaining partions
+
+Create new partition with:
+
+    n # to create new partion
+    p # of the primary type
+    1 # first partition
+    # hit return for default "First sector"
+    # hit return for default "Last sector"
+    w # to write changes to disk
+    
+Format partition with:
+
+    mkfs.ext4 /dev/mmcblkX # where X is the number of the uSD device.
+
+Create mount point for uSD card:
+
+    mkdir /media/card
+
+Use blkid to find the UUID of the uSD device:
+
+    blkid
+
+This will return the UUIDs of all attached storage devices. Copy the one for the uSD device.
+
+Edit the file system table:
+
+    nano /etc/fstab
+
+Add the following line to the end of the file:
+
+    UUID=Your-uSD-UUID /media/card ext4 nofail 0 0
