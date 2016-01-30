@@ -18,4 +18,9 @@ Provides Python libraries for SPI communication. Install as follows:
 
 Usage of the library can be found at http://python-periphery.readthedocs.org/en/latest/spi.html.
 
+## Format uSD card and mount automatically on boot #
+
+Use fdisk to find the appropriate device:
+    fdisk -l
+
 
