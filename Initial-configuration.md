@@ -1,4 +1,4 @@
-## Configuring the device tree overlay #
+## Configure the device tree overlay #
 
 The ADXL345 accelerometer uses SPI for communication. The Beaglebone Black needs to be set up to load the device tree overlay on boot. 
 
